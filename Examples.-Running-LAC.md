@@ -140,7 +140,7 @@ variable is used. Therefore, in experimental studies where want to be
 executed using a parallelism of 5, LAC will be run as follows:
 
 ``` {.bash language="bash" numbers="none"}
- _ LAC_THREADS=5 java -jar lac-0.2.0.jar  config.yml
+$ LAC_THREADS=5 java -jar lac-0.2.0.jar  config.yml
 ```
 
 It will create 5 independent threads, and run each algorithm on one of
