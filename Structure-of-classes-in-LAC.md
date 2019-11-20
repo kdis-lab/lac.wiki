@@ -6,7 +6,7 @@ responsibility. Next figure shows the class diagram for LAC.
 -   [*lac.algorithms*](https://github.com/kdis-lab/lac/tree/main/src/main/java/lac/algorithms) includes the base classes for all the algorithms,
     and one package for each algorithm. Each algorithm is contained in
     one package with the same name as the algorithm. For example,
-    considering the CBA algorithm, the name of the package must
+    considering the [CBA](https://github.com/kdis-lab/lac/tree/main/src/main/java/lac/algorithms/cba) algorithm, the name of the package must
     be _lac.algorithms.cba_. It also contains three important classes:
     _1)_ _Rule_ used to represent each obtained rule; _2)_ _Classifier_,
     is the parent class representing a classifier, it contains logic for
