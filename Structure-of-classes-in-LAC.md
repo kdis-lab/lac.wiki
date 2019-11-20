@@ -1,7 +1,7 @@
 LAC is formed by a couple packages, where each one has its own
 responsibility. Next figure shows the class diagram for LAC.
 
-![Class diagram for LAC.(https://i.ibb.co/7gZmCr2/lac.jpg)
+![Class diagram for LAC](https://i.ibb.co/7gZmCr2/lac.jpg)
 
 -   [*lac.algorithms*](https://github.com/kdis-lab/lac/tree/main/src/main/java/lac/algorithms) includes the base classes for all the algorithms,
     and one package for each algorithm. Each algorithm is contained in
