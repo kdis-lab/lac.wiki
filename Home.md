@@ -1,4 +1,4 @@
-## FAQ
+This Wiki of LAC aims at being a small summary of the [complete manual of LAC](https://github.com/kdis-lab/lac/blob/v0.2.0/doc/manual.pdf). In this sense, a FAQ with the most frequent asked quentions have been created:
 
 * [How to download LAC?](https://github.com/kdis-lab/lac/wiki/Downloading-LAC)
 * [How to get/build LAC?](https://github.com/kdis-lab/lac/wiki/Building-LAC)
@@ -15,7 +15,7 @@ Thinking in developing to add new algorithms or to fix bugs:
 
 If this FAQ is not enough, please see:
 
-* Manual: there is a user/developer manual available at the repository as `doc/manual.pdf`. [Direct link](https://github.com/kdis-lab/lac/blob/v0.1.0/doc/manual.pdf)
-* Javadoc: current source code is also documented by means of [javadoc](https://docs.oracle.com/javase/8/docs/technotes/tools/windows/javadoc.html). Documentation is also at the repository as `doc/javadoc`. [Direct Link](https://github.com/kdis-lab/lac/blob/v0.1.0/doc/javadoc)
+* Manual: there is a user/developer manual available at the repository as `doc/manual.pdf`. [Direct link](https://github.com/kdis-lab/lac/blob/v0.2.0/doc/manual.pdf)
+* Javadoc: current source code is also documented by means of [javadoc](https://docs.oracle.com/javase/8/docs/technotes/tools/windows/javadoc.html). Documentation is also at the repository as `doc/javadoc`. [Direct Link](https://github.com/kdis-lab/lac/blob/v0.2.0/doc/javadoc)
 
 
