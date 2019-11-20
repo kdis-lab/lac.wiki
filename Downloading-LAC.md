@@ -2,42 +2,7 @@ LAC could be downloaded using two different ways: using git as command line or d
 
 ## Using git
 
-Next, the installation of git is described for each supported operative system and a complete explanation on how to download LAC is also carried out.
-
--   GNU-Linux. In this operating system git packages could be installed using the package manager of your distribution. For Debian based systems, it could be installed using:
-
-    ``` {.bash language="bash" numbers="none"}
-     # apt update && apt install git-core
-    ```
-
-    Similarly, for Fedora based systems, it could be installed running:
-
-    ``` {.bash language="bash" numbers="none"}
-     # yum install git-core
-    ```
-
--   MAC OS X. If XCode was previously installed, git may already be installed. Anyway, git could be installed using Homebrew running the  following command.
-
-    ``` {.bash language="bash" numbers="none"}
-     # brew install git
-    ```
-
--   Windows. For this operating system there is a software called *Git for windows* which enables to easily install Git. It can be publicly found on its website (<https://gitforwindows.org/>). From this website (see next Figure), the _Download_ button is clicked.
-
-    ![image](https://i.ibb.co/6rFr8hR/git-download.png)
-
-    This button automatically detects which operating system are being used and download the best possible version. In cases where the detector cannot automatically check which is the best version, it redirects to the Github releases page for this software, where all the available versions could be found. At the time of writing this document, the latest available version is 2.22.0 (See next Figure).
-
-    ![image](https://i.ibb.co/thM2j4q/git-download-github.png)
-
-    The binary installer could be found under the Assets drop-down (See next Figure). *exe* files are recommended since they are more easy to install.
-
-    ![image](https://i.ibb.co/RybBzg0/assets.png)
-
-    Once installer has been downloaded, it has to be started making double click. The Git Setup wizard screen starts. Licence should be read before continuing, and the Next button has to be clicked. Default options are enough, and no change is required. See Manual (Section 2.1) for images of these steps.
-
-
-Once git is installed, to check if it was correctly installed the following command may be executed. In windows it should be run on the Command prompt of windows (cmd). In GNU-Linux or MAC OS X it could be run on whatever terminal emulator is being used.
+Git has to be installed in your system (see [Manual Section 2.1](https://github.com/kdis-lab/lac/blob/main/doc/manual.pdf) for instructions on how to install git in your computer). Once git is installed, to check if it was correctly installed the following command may be executed. In windows it should be run on the Command prompt of windows (cmd). In GNU-Linux or MAC OS X it could be run on whatever terminal emulator is being used.
 
 ``` {.bash language="bash" numbers="none"}
  $ git --version
