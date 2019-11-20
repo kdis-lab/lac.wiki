@@ -119,7 +119,7 @@ following configuration files.
  config.cmar.datasetN.yml
 ```
 
-If only the configuration files of CBA [@cba] want to be executed, the
+If only the configuration files of CBA want to be executed, the
 naive approach would be to write _java_ -_jar_ _lac_-_0.2.0.jar_
 _config.cba.dataset1.yml_ _config.cba.dataset2.yml_ _..._
 _config.cba.databaseN.yml_. But with LAC is much more easy thanks to
