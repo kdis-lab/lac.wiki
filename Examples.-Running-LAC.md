@@ -1,3 +1,5 @@
+This page provides two different kind of examples. First, a basic example is shown where only one algorithm is included. Second, a much more advanced example is also detailed where the automation framework is also used.
+
 # Basic example
 
 In this page an example on how to run an existing algorithm will be detailed. In concrete, the used algorithm is known as CMAR. It will be configured to use two personalized parameters. _min\_sup_ will be set to _1%_, and _min\_conf_ will be set to _80%_. This algorithm will be run on weather.nominal dataset using the arff format. It could be downloaded from Weka Repository at <https://storm.cis.fordham.edu/~gweiss/data-mining/datasets.html>. 
