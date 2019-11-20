@@ -1,4 +1,4 @@
-LAC could be downloaded using two different ways: using git as command line or directly from the webpage. Both options are described below.
+To obtain an executable ready to be run see [releases page](https://github.com/kdis-lab/lac/releases). LAC source code could be downloaded using two different ways: using git as command line or directly from the webpage. Both options are described below.
 
 ## Using git
 
